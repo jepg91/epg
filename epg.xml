@@ -1,0 +1,2259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="csv_to_xmltv">
+  <channel id="5starmax.us">
+    <display-name>5 Star Max US</display-name>
+  </channel>
+  <channel id="aande.us">
+    <display-name>A&amp;E US</display-name>
+  </channel>
+  <channel id="abc10wplg.us">
+    <display-name>ABC 10 Miami US</display-name>
+  </channel>
+  <channel id="abc11whas.us">
+    <display-name>ABC 11 Louisville US</display-name>
+  </channel>
+  <channel id="abc13ktrktv.us">
+    <display-name>ABC 13 Houston US</display-name>
+  </channel>
+  <channel id="abc13kyur.us">
+    <display-name>ABC 13 Alaska US</display-name>
+  </channel>
+  <channel id="abc28wfts.us">
+    <display-name>ABC Tampa Bay US</display-name>
+  </channel>
+  <channel id="abc5wora.us">
+    <display-name>ABC 5 Puerto Rico US</display-name>
+  </channel>
+  <channel id="abc7kabctv.us">
+    <display-name>ABC 7 LA US</display-name>
+  </channel>
+  <channel id="abc7kmghtv.us">
+    <display-name>ABC 7 Denver US</display-name>
+  </channel>
+  <channel id="abc7wlstv.us">
+    <display-name>ABC 7 Chicago US</display-name>
+  </channel>
+  <channel id="abc7wxyz.us">
+    <display-name>ABC 7 Detroit US</display-name>
+  </channel>
+  <channel id="abc8wfaa.us">
+    <display-name>ABC 8 Dallas US</display-name>
+  </channel>
+  <channel id="abc9kmbc.us">
+    <display-name>ABC 9 Kansas City US</display-name>
+  </channel>
+  <channel id="abckgo.us">
+    <display-name>ABC San Francisco US</display-name>
+  </channel>
+  <channel id="abckgtv.us">
+    <display-name>ABC San Diego US</display-name>
+  </channel>
+  <channel id="abckitv.us">
+    <display-name>ABC Honolulu US</display-name>
+  </channel>
+  <channel id="abckjct.us">
+    <display-name>ABC Grand Junction US</display-name>
+  </channel>
+  <channel id="abckomo.us">
+    <display-name>ABC Seattle US</display-name>
+  </channel>
+  <channel id="abcksat.us">
+    <display-name>ABC San Antonio US</display-name>
+  </channel>
+  <channel id="abckstp.us">
+    <display-name>ABC Minneapolis US</display-name>
+  </channel>
+  <channel id="abcktnv.us">
+    <display-name>ABC Las Vegas US</display-name>
+  </channel>
+  <channel id="abckxtv.us">
+    <display-name>ABC Sacramento US</display-name>
+  </channel>
+  <channel id="abcwabc.us">
+    <display-name>ABC NY US</display-name>
+  </channel>
+  <channel id="abcwbay.us">
+    <display-name>ABC Green Bay US</display-name>
+  </channel>
+  <channel id="abcwbko.us">
+    <display-name>ABC Bowling Green US</display-name>
+  </channel>
+  <channel id="abcwbrz.us">
+    <display-name>ABC Baton Rouge US</display-name>
+  </channel>
+  <channel id="abcwcpo.us">
+    <display-name>ABC Cincinatti US</display-name>
+  </channel>
+  <channel id="abcwcvb.us">
+    <display-name>ABC Boston US</display-name>
+  </channel>
+  <channel id="abcwews.us">
+    <display-name>ABC Cleveland US</display-name>
+  </channel>
+  <channel id="abcwftv.us">
+    <display-name>ABC Orlando US</display-name>
+  </channel>
+  <channel id="abcwisn.us">
+    <display-name>ABC Milwaukee US</display-name>
+  </channel>
+  <channel id="abcwjla.us">
+    <display-name>ABC Washington DC US</display-name>
+  </channel>
+  <channel id="abcwkrn.us">
+    <display-name>ABC Nashville US</display-name>
+  </channel>
+  <channel id="abcwmar.us">
+    <display-name>ABC Baltimore US</display-name>
+  </channel>
+  <channel id="abcwmtw.us">
+    <display-name>ABC Auburn US</display-name>
+  </channel>
+  <channel id="abcwpvi.us">
+    <display-name>ABC Philadelphia US</display-name>
+  </channel>
+  <channel id="abcwsb.us">
+    <display-name>ABC Atlanta US</display-name>
+  </channel>
+  <channel id="abcwsoc.us">
+    <display-name>ABC Charlotte US</display-name>
+  </channel>
+  <channel id="abcwsyx.us">
+    <display-name>ABC Columbus US</display-name>
+  </channel>
+  <channel id="abcwtvg.us">
+    <display-name>ABC Toledo US</display-name>
+  </channel>
+  <channel id="abcwwsb.us">
+    <display-name>ABC 7 Sarasota US</display-name>
+  </channel>
+  <channel id="actionmax.us">
+    <display-name>Action Max US</display-name>
+  </channel>
+  <channel id="adultswim.us">
+    <display-name>Adult Swim US</display-name>
+  </channel>
+  <channel id="altpbawpba.us">
+    <display-name>ALTPBA Atlanta US</display-name>
+  </channel>
+  <channel id="amc.us">
+    <display-name>AMC US</display-name>
+  </channel>
+  <channel id="americanheroeschannel.us">
+    <display-name>American Heroes Channel US</display-name>
+  </channel>
+  <channel id="amgtv.us">
+    <display-name>AMG TV US</display-name>
+  </channel>
+  <channel id="animalplanet.us">
+    <display-name>Animal Planet US</display-name>
+  </channel>
+  <channel id="antennatv.us">
+    <display-name>AntennaTV US</display-name>
+  </channel>
+  <channel id="axstv.us">
+    <display-name>AXS UK</display-name>
+  </channel>
+  <channel id="azteca.us">
+    <display-name>Azteca US</display-name>
+  </channel>
+  <channel id="babyfirsttv.us">
+    <display-name>Baby First US</display-name>
+  </channel>
+  <channel id="bandamax.us">
+    <display-name>Bandamax US</display-name>
+  </channel>
+  <channel id="bbcamerica.us">
+    <display-name>BBC America US</display-name>
+  </channel>
+  <channel id="beautyiq.us">
+    <display-name>Beauty IQ US</display-name>
+  </channel>
+  <channel id="beinsportespanol.us">
+    <display-name>beIN Sport en Espanol US</display-name>
+  </channel>
+  <channel id="beinsports.us">
+    <display-name>beIN Sports US</display-name>
+  </channel>
+  <channel id="beinsports2.us">
+    <display-name>beIN Sports 2 US</display-name>
+  </channel>
+  <channel id="beinsports3.us">
+    <display-name>beIN Sports 3 US</display-name>
+  </channel>
+  <channel id="beinsports4.us">
+    <display-name>beIN Sports 4 US</display-name>
+  </channel>
+  <channel id="beinsports5.us">
+    <display-name>beIN Sports 5 US</display-name>
+  </channel>
+  <channel id="beinsports6.us">
+    <display-name>beIN Sports 6 US</display-name>
+  </channel>
+  <channel id="beinsports7.us">
+    <display-name>beIN Sports 7 US</display-name>
+  </channel>
+  <channel id="beinsports8.us">
+    <display-name>beIN Sports 8 US</display-name>
+  </channel>
+  <channel id="beinsports9.us">
+    <display-name>beIN Sports 9 US</display-name>
+  </channel>
+  <channel id="beinsports10.us">
+    <display-name>beIN Sports 10 US</display-name>
+  </channel>
+  <channel id="bet.us">
+    <display-name>BET US</display-name>
+  </channel>
+  <channel id="bether.us">
+    <display-name>BET Her US</display-name>
+  </channel>
+  <channel id="betjams.us">
+    <display-name>BET Jams US</display-name>
+  </channel>
+  <channel id="bigtennetwork.us">
+    <display-name>Big Ten Network US</display-name>
+  </channel>
+  <channel id="blazetv.us">
+    <display-name>Blaze TV US</display-name>
+  </channel>
+  <channel id="bloombergtv.us">
+    <display-name>Bloomberg TV US</display-name>
+  </channel>
+  <channel id="boomerang.us">
+    <display-name>Boomerang US</display-name>
+  </channel>
+  <channel id="bouncetv.us">
+    <display-name>Bounce TV US</display-name>
+  </channel>
+  <channel id="bravo.us">
+    <display-name>Bravo US</display-name>
+  </channel>
+  <channel id="brighamyounguniversity.us">
+    <display-name>KBYU Brigham Young University US</display-name>
+  </channel>
+  <channel id="buzzertv.us">
+    <display-name>Buzzer TV US</display-name>
+  </channel>
+  <channel id="cartoonnetwork.us">
+    <display-name>Cartoon Network US</display-name>
+  </channel>
+  <channel id="catholictv.us">
+    <display-name>Catholic TV US</display-name>
+  </channel>
+  <channel id="cbs11ktva.us">
+    <display-name>CBS 11 Alaska US</display-name>
+  </channel>
+  <channel id="cbs11wtol.us">
+    <display-name>CBS 11 Toledo US</display-name>
+  </channel>
+  <channel id="cbs17wncn.us">
+    <display-name>CBS 17 Carolina US</display-name>
+  </channel>
+  <channel id="cbs21whp.us">
+    <display-name>CBS 21 Central PA US</display-name>
+  </channel>
+  <channel id="cbs2kdka.us">
+    <display-name>CBS 2 Pittsburgh US</display-name>
+  </channel>
+  <channel id="cbs32wlky.us">
+    <display-name>CBS 32 Louisville US</display-name>
+  </channel>
+  <channel id="cbs3wisc.us">
+    <display-name>CBS 3 Madison US</display-name>
+  </channel>
+  <channel id="cbs46wgcltv.us">
+    <display-name>CBS 46 Atlanta US</display-name>
+  </channel>
+  <channel id="cbs4kcnctv.us">
+    <display-name>CBS 4 Denver US</display-name>
+  </channel>
+  <channel id="cbs4wwl.us">
+    <display-name>CBS 4 New Orleans US</display-name>
+  </channel>
+  <channel id="cbs5kctv.us">
+    <display-name>CBS 5 Kansas City US</display-name>
+  </channel>
+  <channel id="cbs62wwjtv.us">
+    <display-name>CBS 62 Detroit US</display-name>
+  </channel>
+  <channel id="cbs7whio.us">
+    <display-name>CBS 7 Dayton US</display-name>
+  </channel>
+  <channel id="cbskcbs.us">
+    <display-name>CBS LA US</display-name>
+  </channel>
+  <channel id="cbskfmb.us">
+    <display-name>CBS San Diego US</display-name>
+  </channel>
+  <channel id="cbskgmb.us">
+    <display-name>CBS Honolulu US</display-name>
+  </channel>
+  <channel id="cbskhou.us">
+    <display-name>CBS Houston US</display-name>
+  </channel>
+  <channel id="cbskiro.us">
+    <display-name>CBS Seattle US</display-name>
+  </channel>
+  <channel id="cbsklas.us">
+    <display-name>CBS Las Vegas US</display-name>
+  </channel>
+  <channel id="cbskotv.us">
+    <display-name>CBS Tulsa US</display-name>
+  </channel>
+  <channel id="cbskovr.us">
+    <display-name>CBS Sacramento US</display-name>
+  </channel>
+  <channel id="cbskpho.us">
+    <display-name>CBS 5 Phoenix US</display-name>
+  </channel>
+  <channel id="cbskrex.us">
+    <display-name>CBS Grand Junction US</display-name>
+  </channel>
+  <channel id="cbskyw.us">
+    <display-name>CBS Philadelphia US</display-name>
+  </channel>
+  <channel id="cbssportsnetwork.us">
+    <display-name>CBS Sports Network US</display-name>
+  </channel>
+  <channel id="cbswabi.us">
+    <display-name>CBS Bangor US</display-name>
+  </channel>
+  <channel id="cbswafb.us">
+    <display-name>CBS Baton Rouge US</display-name>
+  </channel>
+  <channel id="cbswbbmtv.us">
+    <display-name>CBS Chicago US</display-name>
+  </channel>
+  <channel id="cbswbns.us">
+    <display-name>CBS Columbus US</display-name>
+  </channel>
+  <channel id="cbswbtv.us">
+    <display-name>CBS Charlotte US</display-name>
+  </channel>
+  <channel id="cbswbz.us">
+    <display-name>CBS Boston US</display-name>
+  </channel>
+  <channel id="cbswcbs.us">
+    <display-name>CBS NY US</display-name>
+  </channel>
+  <channel id="cbswcco.us">
+    <display-name>CBS Minneapolis US</display-name>
+  </channel>
+  <channel id="cbswdjt.us">
+    <display-name>CBS Milwaukee US</display-name>
+  </channel>
+  <channel id="cbswfor.us">
+    <display-name>CBS Miami US</display-name>
+  </channel>
+  <channel id="cbswgme.us">
+    <display-name>CBS Portland US</display-name>
+  </channel>
+  <channel id="cbswinknews.us">
+    <display-name>CBS Wink News US</display-name>
+  </channel>
+  <channel id="cbswjz.us">
+    <display-name>CBS Baltimore US</display-name>
+  </channel>
+  <channel id="cbswkmg.us">
+    <display-name>CBS Orlando US</display-name>
+  </channel>
+  <channel id="cbswkyt.us">
+    <display-name>CBS Lexington US</display-name>
+  </channel>
+  <channel id="cbswoio.us">
+    <display-name>CBS Cleveland US</display-name>
+  </channel>
+  <channel id="cbswsaw.us">
+    <display-name>CBS Wausau US</display-name>
+  </channel>
+  <channel id="cbswtsp.us">
+    <display-name>CBS Tampa Bay US</display-name>
+  </channel>
+  <channel id="cbswtvf.us">
+    <display-name>CBS Nashville US</display-name>
+  </channel>
+  <channel id="cbswusa.us">
+    <display-name>CBS Washington DC US</display-name>
+  </channel>
+  <channel id="cbswymt.us">
+    <display-name>CBS Hazard US</display-name>
+  </channel>
+  <channel id="cinelatino.us">
+    <display-name>Cine Latino US</display-name>
+  </channel>
+  <channel id="cinemascreeningroom.us">
+    <display-name>Cinema Screening Room US</display-name>
+  </channel>
+  <channel id="cinemascreeningroom100.us">
+    <display-name>Cinema Screening Room 100 US</display-name>
+  </channel>
+  <channel id="cinemascreeningroom200.us">
+    <display-name>Cinema Screening Room 200 US</display-name>
+  </channel>
+  <channel id="cinemascreeningroom201.us">
+    <display-name>Cinema Screening Room 201 US</display-name>
+  </channel>
+  <channel id="cinemax.us">
+    <display-name>Cinemax US</display-name>
+  </channel>
+  <channel id="cinesony.us">
+    <display-name>Cine Sony US</display-name>
+  </channel>
+  <channel id="cmt.us">
+    <display-name>CMT US</display-name>
+  </channel>
+  <channel id="cnbc.us">
+    <display-name>CNBC US</display-name>
+  </channel>
+  <channel id="cnbcworld.us">
+    <display-name>CNBC World US</display-name>
+  </channel>
+  <channel id="cnn.us">
+    <display-name>CNN US</display-name>
+  </channel>
+  <channel id="cnnespanol.us">
+    <display-name>CNN Espanol US</display-name>
+  </channel>
+  <channel id="comcastsportsnet.us">
+    <display-name>Comcast Sportsnet US</display-name>
+  </channel>
+  <channel id="comcastsportsnetbayarea.us">
+    <display-name>Comcast SportsNet Bay Area US</display-name>
+  </channel>
+  <channel id="comcastsportsnetcaliforniaplus.us">
+    <display-name>Comcast SportsNet California US</display-name>
+  </channel>
+  <channel id="comcastsportsnetchicago.us">
+    <display-name>Comcast SportsNet Chicago US</display-name>
+  </channel>
+  <channel id="comcastsportsnetnewengland.us">
+    <display-name>Comcast Sportsnet New England US</display-name>
+  </channel>
+  <channel id="comcastsportsnetphiladelphia.us">
+    <display-name>Comcast SportsNet Philadelphia</display-name>
+  </channel>
+  <channel id="comedycentral.us">
+    <display-name>Comedy Central US</display-name>
+  </channel>
+  <channel id="comedytv.us">
+    <display-name>ComedyTV US</display-name>
+  </channel>
+  <channel id="comet.us">
+    <display-name>Comet US</display-name>
+  </channel>
+  <channel id="cookingchannel.us">
+    <display-name>Cooking Channel US</display-name>
+  </channel>
+  <channel id="cornerstonetelevision.us">
+    <display-name>Cornerstone Television US</display-name>
+  </channel>
+  <channel id="cozitv.us">
+    <display-name>Cozi TV US</display-name>
+  </channel>
+  <channel id="createtv.us">
+    <display-name>CreateTV US</display-name>
+  </channel>
+  <channel id="crimeinvestigation.us">
+    <display-name>Crime and Investigation US</display-name>
+  </channel>
+  <channel id="cspan.us">
+    <display-name>CSPAN US</display-name>
+  </channel>
+  <channel id="cspan2.us">
+    <display-name>CSPAN 2 US</display-name>
+  </channel>
+  <channel id="cspan3.us">
+    <display-name>CSPAN 3 US</display-name>
+  </channel>
+  <channel id="cw.us">
+    <display-name>CW US</display-name>
+  </channel>
+  <channel id="cw50wpwr.us">
+    <display-name>CW50 Chicago US</display-name>
+  </channel>
+  <channel id="cw57wpsg.us">
+    <display-name>CW 57 Philadelphia US</display-name>
+  </channel>
+  <channel id="cwcentralpawhp.us">
+    <display-name>CW Central PA US</display-name>
+  </channel>
+  <channel id="cwkmax.us">
+    <display-name>CW Sacramento US</display-name>
+  </channel>
+  <channel id="cwkvcw.us">
+    <display-name>CW Las Vegas US</display-name>
+  </channel>
+  <channel id="cwwnuv.us">
+    <display-name>CW Baltimore US</display-name>
+  </channel>
+  <channel id="daystar.us">
+    <display-name>Daystar US</display-name>
+  </channel>
+  <channel id="decades.us">
+    <display-name>Decades US</display-name>
+  </channel>
+  <channel id="destinationamerica.us">
+    <display-name>Destination America US</display-name>
+  </channel>
+  <channel id="discoverychannel.us">
+    <display-name>Discovery Channel US</display-name>
+  </channel>
+  <channel id="discoveryespanol.us">
+    <display-name>Discovery en Espanol US</display-name>
+  </channel>
+  <channel id="discoveryfamily.us">
+    <display-name>Discovery Family Channel US</display-name>
+  </channel>
+  <channel id="discoverylife.us">
+    <display-name>Discovery Life US</display-name>
+  </channel>
+  <channel id="discoveryscience.us">
+    <display-name>Discovery Science US</display-name>
+  </channel>
+  <channel id="disneychannel.us">
+    <display-name>Disney US</display-name>
+  </channel>
+  <channel id="disneyjunior.us">
+    <display-name>Disney Junior US</display-name>
+  </channel>
+  <channel id="disneyxd.us">
+    <display-name>Disney XD US</display-name>
+  </channel>
+  <channel id="doityourselfnetwork.us">
+    <display-name>Do it Yourself Network US</display-name>
+  </channel>
+  <channel id="dogtv.us">
+    <display-name>Dog TV US</display-name>
+  </channel>
+  <channel id="dtvcinema119.us">
+    <display-name>DTV Cinema 119 US</display-name>
+  </channel>
+  <channel id="dtvcinema120.us">
+    <display-name>DTV Cinema 120 US</display-name>
+  </channel>
+  <channel id="dtvcinema121.us">
+    <display-name>DTV Cinema 121 US</display-name>
+  </channel>
+  <channel id="dtvcinema122.us">
+    <display-name>DTV Cinema 122 US</display-name>
+  </channel>
+  <channel id="dtvcinema123.us">
+    <display-name>DTV Cinema 123 US</display-name>
+  </channel>
+  <channel id="dtvcinema124.us">
+    <display-name>DTV Cinema 124 US</display-name>
+  </channel>
+  <channel id="dtvcinema126.us">
+    <display-name>DTV Cinema 126 US</display-name>
+  </channel>
+  <channel id="dtvcinema127.us">
+    <display-name>DTV Cinema 127 US</display-name>
+  </channel>
+  <channel id="dtvcinema128.us">
+    <display-name>DTV Cinema 128 US</display-name>
+  </channel>
+  <channel id="dtvcinema129.us">
+    <display-name>DTV Cinema 129 US</display-name>
+  </channel>
+  <channel id="dtvcinema130.us">
+    <display-name>DTV Cinema 130 US</display-name>
+  </channel>
+  <channel id="dtvcinema131.us">
+    <display-name>DTV Cinema 131 US</display-name>
+  </channel>
+  <channel id="dtvcinema135.us">
+    <display-name>DTV Cinema 135 US</display-name>
+  </channel>
+  <channel id="dtvcinema136.us">
+    <display-name>DTV Cinema 136 US</display-name>
+  </channel>
+  <channel id="dtvcinema138.us">
+    <display-name>DTV Cinema 138 US</display-name>
+  </channel>
+  <channel id="dtvcinema139.us">
+    <display-name>DTV Cinema 139 US</display-name>
+  </channel>
+  <channel id="dtvcinema140.us">
+    <display-name>DTV Cinema 140 US</display-name>
+  </channel>
+  <channel id="dtvcinema141.us">
+    <display-name>DTV Cinema 141 US</display-name>
+  </channel>
+  <channel id="dtvcinema142.us">
+    <display-name>DTV Cinema 142 US</display-name>
+  </channel>
+  <channel id="dtvcinema143.us">
+    <display-name>DTV Cinema 143 US</display-name>
+  </channel>
+  <channel id="dtvcinema144.us">
+    <display-name>DTV Cinema 144 US</display-name>
+  </channel>
+  <channel id="dtvcinema145.us">
+    <display-name>DTV Cinema 145 US</display-name>
+  </channel>
+  <channel id="dtvcinema147.us">
+    <display-name>DTV Cinema 147 US</display-name>
+  </channel>
+  <channel id="dtvcinema148.us">
+    <display-name>DTV Cinema 148 US</display-name>
+  </channel>
+  <channel id="dtvcinema149.us">
+    <display-name>DTV Cinema 149 US</display-name>
+  </channel>
+  <channel id="dtvcinema150.us">
+    <display-name>DTV Cinema 150 US</display-name>
+  </channel>
+  <channel id="dtvcinema151.us">
+    <display-name>DTV Cinema 151 US</display-name>
+  </channel>
+  <channel id="dtvcinema152.us">
+    <display-name>DTV Cinema 152 US</display-name>
+  </channel>
+  <channel id="dtvcinema153.us">
+    <display-name>DTV Cinema 153 US</display-name>
+  </channel>
+  <channel id="dtvcinema154.us">
+    <display-name>DTV Cinema 154 US</display-name>
+  </channel>
+  <channel id="dtvcinema155.us">
+    <display-name>DTV Cinema 155 US</display-name>
+  </channel>
+  <channel id="dtvcinema156.us">
+    <display-name>DTV Cinema 156 US</display-name>
+  </channel>
+  <channel id="dtvcinema157.us">
+    <display-name>DTV Cinema 157 US</display-name>
+  </channel>
+  <channel id="dtvcinema158.us">
+    <display-name>DTV Cinema 158 US</display-name>
+  </channel>
+  <channel id="dtvcinema159.us">
+    <display-name>DTV Cinema 159 US</display-name>
+  </channel>
+  <channel id="dtvcinema166.us">
+    <display-name>DTV Cinema 166 US</display-name>
+  </channel>
+  <channel id="dtvcinema168.us">
+    <display-name>DTV Cinema 168 US</display-name>
+  </channel>
+  <channel id="dtvcinema169.us">
+    <display-name>DTV Cinema 169 US</display-name>
+  </channel>
+  <channel id="dtvcinema173.us">
+    <display-name>DTV Cinema 173 US</display-name>
+  </channel>
+  <channel id="dtvcinema174.us">
+    <display-name>DTV Cinema 174 US</display-name>
+  </channel>
+  <channel id="dtvcinema175.us">
+    <display-name>DTV Cinema 175 US</display-name>
+  </channel>
+  <channel id="dtvcinema176.us">
+    <display-name>DTV Cinema 176 US</display-name>
+  </channel>
+  <channel id="dtvcinema177.us">
+    <display-name>DTV Cinema 177 US</display-name>
+  </channel>
+  <channel id="dtvcinema178.us">
+    <display-name>DTV Cinema 178 US</display-name>
+  </channel>
+  <channel id="dtvcinema179.us">
+    <display-name>DTV Cinema 179 US</display-name>
+  </channel>
+  <channel id="dtvcinema180.us">
+    <display-name>DTV Cinema 180 US</display-name>
+  </channel>
+  <channel id="dtvcinema181.us">
+    <display-name>DTV Cinema 181 US</display-name>
+  </channel>
+  <channel id="dtvcinema182.us">
+    <display-name>DTV Cinema 182 US</display-name>
+  </channel>
+  <channel id="dtvcinema183.us">
+    <display-name>DTV Cinema 183 US</display-name>
+  </channel>
+  <channel id="dtvcinema184.us">
+    <display-name>DTV Cinema 184 US</display-name>
+  </channel>
+  <channel id="dtvcinema185.us">
+    <display-name>DTV Cinema 185 US</display-name>
+  </channel>
+  <channel id="dtvcinema186.us">
+    <display-name>DTV Cinema 186 US</display-name>
+  </channel>
+  <channel id="dtvcinema187.us">
+    <display-name>DTV Cinema 187 US</display-name>
+  </channel>
+  <channel id="dtvcinema188.us">
+    <display-name>DTV Cinema 188 US</display-name>
+  </channel>
+  <channel id="dtvcinema189.us">
+    <display-name>DTV Cinema 189 US</display-name>
+  </channel>
+  <channel id="dtvcinema190.us">
+    <display-name>DTV Cinema 190 US</display-name>
+  </channel>
+  <channel id="dtvcinema191.us">
+    <display-name>DTV Cinema 191 US</display-name>
+  </channel>
+  <channel id="dtvcinema192.us">
+    <display-name>DTV Cinema 192 US</display-name>
+  </channel>
+  <channel id="dtvcinema193.us">
+    <display-name>DTV Cinema 193 US</display-name>
+  </channel>
+  <channel id="dtvcinema194.us">
+    <display-name>DTV Cinema 194 US</display-name>
+  </channel>
+  <channel id="dtvcinema195.us">
+    <display-name>DTV Cinema 195 US</display-name>
+  </channel>
+  <channel id="dtvcinema196.us">
+    <display-name>DTV Cinema 196 US</display-name>
+  </channel>
+  <channel id="eentertainment.us">
+    <display-name>E! Entertainment US</display-name>
+  </channel>
+  <channel id="elevensports.us">
+    <display-name>Eleven Sports US</display-name>
+  </channel>
+  <channel id="elrey.us">
+    <display-name>El Rey US</display-name>
+  </channel>
+  <channel id="enlace.us">
+    <display-name>Enlace US</display-name>
+  </channel>
+  <channel id="epix.us">
+    <display-name>EPIX US</display-name>
+  </channel>
+  <channel id="epix2.us">
+    <display-name>EPIX2 US</display-name>
+  </channel>
+  <channel id="epixhits.us">
+    <display-name>EPIX Hits US</display-name>
+  </channel>
+  <channel id="epixdrivein.us">
+    <display-name>Epix DriveIn US</display-name>
+  </channel>
+  <channel id="escape.us">
+    <display-name>Escape US</display-name>
+  </channel>
+  <channel id="espn.us">
+    <display-name>ESPN US</display-name>
+  </channel>
+  <channel id="espn2.us">
+    <display-name>ESPN2 US</display-name>
+  </channel>
+  <channel id="espnclassics.us">
+    <display-name>ESPN Classic US</display-name>
+  </channel>
+  <channel id="espndeportes.us">
+    <display-name>ESPN Deportes US</display-name>
+  </channel>
+  <channel id="espnnews.us">
+    <display-name>ESPN News US</display-name>
+  </channel>
+  <channel id="espnu.us">
+    <display-name>ESPN U US</display-name>
+  </channel>
+  <channel id="espncollegeextra1.us">
+    <display-name>ESPN College Extra 1 US</display-name>
+  </channel>
+  <channel id="espncollegeextra2.us">
+    <display-name>ESPN College Extra 2 US</display-name>
+  </channel>
+  <channel id="espncollegeextra3.us">
+    <display-name>ESPN College Extra 3 US</display-name>
+  </channel>
+  <channel id="espncollegeextra4.us">
+    <display-name>ESPN College Extra 4 US</display-name>
+  </channel>
+  <channel id="espncollegeextra5.us">
+    <display-name>ESPN College Extra 5 US</display-name>
+  </channel>
+  <channel id="espncollegeextra6.us">
+    <display-name>ESPN College Extra 6 US</display-name>
+  </channel>
+  <channel id="espncollegeextra7.us">
+    <display-name>ESPN College Extra 7 US</display-name>
+  </channel>
+  <channel id="espncollegeextra8.us">
+    <display-name>ESPN College Extra 8 US</display-name>
+  </channel>
+  <channel id="estrella.us">
+    <display-name>Estrella US</display-name>
+  </channel>
+  <channel id="evine.us">
+    <display-name>EVINE US</display-name>
+  </channel>
+  <channel id="ewtn.us">
+    <display-name>EWTN US</display-name>
+  </channel>
+  <channel id="ewtnespanol.us">
+    <display-name>EWTN Espanol US</display-name>
+  </channel>
+  <channel id="foxcollegesportspacific.us">
+    <display-name>FOX College Sports Pacific US</display-name>
+  </channel>
+  <channel id="foxcollegesportsatlantic.us">
+    <display-name>FOX College Sports Atlantic US</display-name>
+  </channel>
+  <channel id="foxcollegesportscentral.us">
+    <display-name>FOX College Sports Central US</display-name>
+  </channel>
+  <channel id="flix.us">
+    <display-name>Flix US</display-name>
+  </channel>
+  <channel id="foodnetwork.us">
+    <display-name>Food Network US</display-name>
+  </channel>
+  <channel id="fox10ksaz.us">
+    <display-name>Fox 10 Phoenix US</display-name>
+  </channel>
+  <channel id="fox10kutp.us">
+    <display-name>Fox 10 Extra Phoenix US</display-name>
+  </channel>
+  <channel id="fox11kttv.us">
+    <display-name>Fox 11 LA US</display-name>
+  </channel>
+  <channel id="fox25wfxt.us">
+    <display-name>FOX 25 Boston US</display-name>
+  </channel>
+  <channel id="fox28wtte.us">
+    <display-name>Fox 28 Columbus US</display-name>
+  </channel>
+  <channel id="fox2ktvi.us">
+    <display-name>FOX 2 St. Louis US</display-name>
+  </channel>
+  <channel id="fox30wfox.us">
+    <display-name>Fox 30 Jacksonville US</display-name>
+  </channel>
+  <channel id="fox31kdvr.us">
+    <display-name>FOX 31 Denver US</display-name>
+  </channel>
+  <channel id="fox32wfld.us">
+    <display-name>FOX 32 Chicago US</display-name>
+  </channel>
+  <channel id="fox36wupw.us">
+    <display-name>Fox 36 Toledo US</display-name>
+  </channel>
+  <channel id="fox41wdrb.us">
+    <display-name>FOX 41 Louisville US</display-name>
+  </channel>
+  <channel id="fox4ktby.us">
+    <display-name>Fox 4 Alaska US</display-name>
+  </channel>
+  <channel id="fox4wdaf.us">
+    <display-name>FOX 4 Kansas City US</display-name>
+  </channel>
+  <channel id="fox.us">
+    <display-name>FOX NY US</display-name>
+  </channel>
+  <channel id="foxbusiness.us">
+    <display-name>Fox Business US</display-name>
+  </channel>
+  <channel id="foxdeportes.us">
+    <display-name>Fox Deportes Espanol US</display-name>
+  </channel>
+  <channel id="foxkabb.us">
+    <display-name>Fox San Antonio US</display-name>
+  </channel>
+  <channel id="foxkcpq.us">
+    <display-name>FOX Tacoma US</display-name>
+  </channel>
+  <channel id="foxkdfw.us">
+    <display-name>FOX Dallas US</display-name>
+  </channel>
+  <channel id="foxkfqx.us">
+    <display-name>FOX Grand Junction US</display-name>
+  </channel>
+  <channel id="foxkfxa.us">
+    <display-name>FOX Cedar Rapids US</display-name>
+  </channel>
+  <channel id="foxkhon.us">
+    <display-name>FOX Honolulu US</display-name>
+  </channel>
+  <channel id="foxkmsp.us">
+    <display-name>FOX 9 Minneapolis US</display-name>
+  </channel>
+  <channel id="foxkoki.us">
+    <display-name>Fox Tulsa US</display-name>
+  </channel>
+  <channel id="foxkriv.us">
+    <display-name>FOX Houston US</display-name>
+  </channel>
+  <channel id="foxkswb.us">
+    <display-name>FOX San Diego US</display-name>
+  </channel>
+  <channel id="foxktxl.us">
+    <display-name>FOX Sacramento US</display-name>
+  </channel>
+  <channel id="foxkvvu.us">
+    <display-name>FOX Las Vegas US</display-name>
+  </channel>
+  <channel id="foxlife.us">
+    <display-name>Fox Life US</display-name>
+  </channel>
+  <channel id="foxmidwestkansascity.us">
+    <display-name>FOX Sports Midwest Kansas City US</display-name>
+  </channel>
+  <channel id="foxnews.us">
+    <display-name>Fox News US</display-name>
+  </channel>
+  <channel id="foxsoccerplus.us">
+    <display-name>Fox Soccer Plus US</display-name>
+  </channel>
+  <channel id="foxsportswest.us">
+    <display-name>Fox Sports West US</display-name>
+  </channel>
+  <channel id="foxsports1.us">
+    <display-name>Fox Sports 1 US</display-name>
+  </channel>
+  <channel id="foxsports2.us">
+    <display-name>Fox Sports 2 US</display-name>
+  </channel>
+  <channel id="foxsportsarizona.us">
+    <display-name>Fox Sports Arizona US</display-name>
+  </channel>
+  <channel id="foxsportscarolinas.us">
+    <display-name>FOX Sports South Carolinas US</display-name>
+  </channel>
+  <channel id="foxsportsdetroit.us">
+    <display-name>Fox Sports Detroit US</display-name>
+  </channel>
+  <channel id="foxsportsflorida.us">
+    <display-name>Fox Sports Florida US</display-name>
+  </channel>
+  <channel id="foxsportsindiana.us">
+    <display-name>FOX Sports Indiana US</display-name>
+  </channel>
+  <channel id="foxsportsmidwest.us">
+    <display-name>Fox Sports Midwest US</display-name>
+  </channel>
+  <channel id="foxsportsmidwestindiana.us">
+    <display-name>FOX Sports Midwest Indiana US</display-name>
+  </channel>
+  <channel id="foxsportsmidweststlouis.us">
+    <display-name>FOX Sports Midwest St. Louis US</display-name>
+  </channel>
+  <channel id="foxsportsneworleans.us">
+    <display-name>FOX Sports New Orleans US</display-name>
+  </channel>
+  <channel id="foxsportsnorth.us">
+    <display-name>Fox Sports North US</display-name>
+  </channel>
+  <channel id="foxsportsohiocincinnati.us">
+    <display-name>Fox Sports Cincinnati US</display-name>
+  </channel>
+  <channel id="foxsportsohiocleveland.us">
+    <display-name>Fox Sports Cleveland US</display-name>
+  </channel>
+  <channel id="foxsportsoklahoma.us">
+    <display-name>FOX Sports Oklahoma US</display-name>
+  </channel>
+  <channel id="foxsportsprimeticket.us">
+    <display-name>Fox Sports Prime Ticket US</display-name>
+  </channel>
+  <channel id="foxsportssandiego.us">
+    <display-name>Fox Sports San Diego US</display-name>
+  </channel>
+  <channel id="foxsportssouth.us">
+    <display-name>Fox Sports South US</display-name>
+  </channel>
+  <channel id="foxsportssoutheast.us">
+    <display-name>Fox Sports Southeast US</display-name>
+  </channel>
+  <channel id="foxsportssouthnashville.us">
+    <display-name>FOX Sports South Nashville US</display-name>
+  </channel>
+  <channel id="foxsportssouthwest.us">
+    <display-name>Fox Sports Southwest US</display-name>
+  </channel>
+  <channel id="foxsportssun.us">
+    <display-name>Fox Sports Sun US</display-name>
+  </channel>
+  <channel id="foxsportswisconsin.us">
+    <display-name>Fox Sports Wisconsin US</display-name>
+  </channel>
+  <channel id="foxwaga.us">
+    <display-name>FOX Atlanta US</display-name>
+  </channel>
+  <channel id="foxwbff.us">
+    <display-name>FOX Baltimore US</display-name>
+  </channel>
+  <channel id="foxwiti.us">
+    <display-name>FOX Milwaukee US</display-name>
+  </channel>
+  <channel id="foxwjbk.us">
+    <display-name>Fox 2 Detroit US</display-name>
+  </channel>
+  <channel id="foxwjw.us">
+    <display-name>FOX 8 Cleveland US</display-name>
+  </channel>
+  <channel id="foxwjzy.us">
+    <display-name>FOX Charlotte US</display-name>
+  </channel>
+  <channel id="foxwnyw.us">
+    <display-name>FOX NY US</display-name>
+  </channel>
+  <channel id="foxwofl.us">
+    <display-name>FOX Orlando US</display-name>
+  </channel>
+  <channel id="foxwttg.us">
+    <display-name>FOX Washington DC US</display-name>
+  </channel>
+  <channel id="foxwtvt.us">
+    <display-name>FOX Tampa Bay US</display-name>
+  </channel>
+  <channel id="foxwtxf.us">
+    <display-name>Fox Philadelphia US</display-name>
+  </channel>
+  <channel id="foxwvii.us">
+    <display-name>Fox Bangor US</display-name>
+  </channel>
+  <channel id="foxwvue.us">
+    <display-name>Fox New Orleans US</display-name>
+  </channel>
+  <channel id="foxwxix.us">
+    <display-name>Fox Cincinnaty US</display-name>
+  </channel>
+  <channel id="foxwztv.us">
+    <display-name>FOX Nashville US</display-name>
+  </channel>
+  <channel id="freeform.us">
+    <display-name>Freeform US</display-name>
+  </channel>
+  <channel id="fusetv.us">
+    <display-name>Fuse US</display-name>
+  </channel>
+  <channel id="fusion.us">
+    <display-name>Fusion US</display-name>
+  </channel>
+  <channel id="fx.us">
+    <display-name>FX US</display-name>
+  </channel>
+  <channel id="fxmoviechannel.us">
+    <display-name>FX Movie Channel US</display-name>
+  </channel>
+  <channel id="fxx.us">
+    <display-name>FXX US</display-name>
+  </channel>
+  <channel id="fyi.us">
+    <display-name>FYI US</display-name>
+  </channel>
+  <channel id="galavision.us">
+    <display-name>Galavision US</display-name>
+  </channel>
+  <channel id="gameshownetwork.us">
+    <display-name>Game Show Network US</display-name>
+  </channel>
+  <channel id="gemshoppingnetwork.us">
+    <display-name>Gem Shopping Network US</display-name>
+  </channel>
+  <channel id="gettv.us">
+    <display-name>Get TV US</display-name>
+  </channel>
+  <channel id="godslearningchannel.us">
+    <display-name>God\&#x27;s Learning Channel US</display-name>
+  </channel>
+  <channel id="godtv.us">
+    <display-name>God TV US</display-name>
+  </channel>
+  <channel id="golfchannel.us">
+    <display-name>The Golf Channel US</display-name>
+  </channel>
+  <channel id="goltv.us">
+    <display-name>Gol TV US</display-name>
+  </channel>
+  <channel id="goltvspanish.us">
+    <display-name>Gol TV ES US</display-name>
+  </channel>
+  <channel id="greatamericancountry.us">
+    <display-name>Great American Country US</display-name>
+  </channel>
+  <channel id="grit.us">
+    <display-name>Grit US</display-name>
+  </channel>
+  <channel id="hallmark.us">
+    <display-name>Hallmark Channel US</display-name>
+  </channel>
+  <channel id="hallmarkdrama.us">
+    <display-name>Hallmark Drama US</display-name>
+  </channel>
+  <channel id="hallmarkmoviesmysteries.us">
+    <display-name>Hallmark Movies and Mysteries US</display-name>
+  </channel>
+  <channel id="hbo.us">
+    <display-name>HBO US</display-name>
+  </channel>
+  <channel id="hbo2.us">
+    <display-name>HBO 2 US</display-name>
+  </channel>
+  <channel id="hbocomedy.us">
+    <display-name>HBO Comedy US</display-name>
+  </channel>
+  <channel id="hbofamily.us">
+    <display-name>HBO Family US</display-name>
+  </channel>
+  <channel id="hbolatino.us">
+    <display-name>HBO Latino US</display-name>
+  </channel>
+  <channel id="hbomax.us">
+    <display-name>HBO Max US</display-name>
+  </channel>
+  <channel id="hbomaxprime.us">
+    <display-name>HBO Max Prime US</display-name>
+  </channel>
+  <channel id="hbomaxup.us">
+    <display-name>HBO Max Up US</display-name>
+  </channel>
+  <channel id="hbosignature.us">
+    <display-name>HBO Signature US</display-name>
+  </channel>
+  <channel id="hbozone.us">
+    <display-name>HBO Zone US</display-name>
+  </channel>
+  <channel id="hdnetmovies.us">
+    <display-name>HDNet Movies US</display-name>
+  </channel>
+  <channel id="heroesandiconstv.us">
+    <display-name>Heroes And Icons TV US</display-name>
+  </channel>
+  <channel id="hgtv.us">
+    <display-name>HGTV US</display-name>
+  </channel>
+  <channel id="hillsong.us">
+    <display-name>Hillsong US</display-name>
+  </channel>
+  <channel id="historychannel.us">
+    <display-name>History Channel US</display-name>
+  </channel>
+  <channel id="historyenespanol.us">
+    <display-name>History en Espanol US</display-name>
+  </channel>
+  <channel id="hln.us">
+    <display-name>HLN US</display-name>
+  </channel>
+  <channel id="holatv.us">
+    <display-name>Hola TV US</display-name>
+  </channel>
+  <channel id="homeshoppingnetwork.us">
+    <display-name>Home Shopping Network US</display-name>
+  </channel>
+  <channel id="hopechannel.us">
+    <display-name>Hope Channel US</display-name>
+  </channel>
+  <channel id="hsn2.us">
+    <display-name>HSN2 US</display-name>
+  </channel>
+  <channel id="impact.us">
+    <display-name>IMPACT US</display-name>
+  </channel>
+  <channel id="independentfilmchannel.us">
+    <display-name>Independent Film Channel US</display-name>
+  </channel>
+  <channel id="indieplex.us">
+    <display-name>IndiePlex US</display-name>
+  </channel>
+  <channel id="insp.us">
+    <display-name>INSP US</display-name>
+  </channel>
+  <channel id="investigationdiscovery.us">
+    <display-name>Investigation Discovery US</display-name>
+  </channel>
+  <channel id="ion.us">
+    <display-name>ION US</display-name>
+  </channel>
+  <channel id="ionlife.us">
+    <display-name>ION Life US</display-name>
+  </channel>
+  <channel id="jewelrytelevision.us">
+    <display-name>Jewelry Television US</display-name>
+  </channel>
+  <channel id="jewishlifetv.us">
+    <display-name>Jewish Life US</display-name>
+  </channel>
+  <channel id="justicecentral.us">
+    <display-name>Justice Central US</display-name>
+  </channel>
+  <channel id="kcal.us">
+    <display-name>KCAL US</display-name>
+  </channel>
+  <channel id="kcet.us">
+    <display-name>KCET US</display-name>
+  </channel>
+  <channel id="ktla.us">
+    <display-name>KTLA US</display-name>
+  </channel>
+  <channel id="kgbycozi.us">
+    <display-name>KGBY Cozi US</display-name>
+  </channel>
+  <channel id="kube.us">
+    <display-name>KUBE Houston US</display-name>
+  </channel>
+  <channel id="lafftv.us">
+    <display-name>Laff TV US</display-name>
+  </channel>
+  <channel id="lifetimemovies.us">
+    <display-name>Lifetime Movies US</display-name>
+  </channel>
+  <channel id="lifetimenetwork.us">
+    <display-name>Lifetime Network US</display-name>
+  </channel>
+  <channel id="lmn.us">
+    <display-name>LMN US</display-name>
+  </channel>
+  <channel id="logo.us">
+    <display-name>LOGO US</display-name>
+  </channel>
+  <channel id="thelonghonrnetwork.us">
+    <display-name>Longhorn Network US</display-name>
+  </channel>
+  <channel id="madisonsquaregarden.us">
+    <display-name>MSG US</display-name>
+  </channel>
+  <channel id="madisonsquaregardenplus.us">
+    <display-name>MSG Plus US</display-name>
+  </channel>
+  <channel id="mavtv.us">
+    <display-name>MavTV US</display-name>
+  </channel>
+  <channel id="megatv.us">
+    <display-name>Mega TV US</display-name>
+  </channel>
+  <channel id="metvwjlp.us">
+    <display-name>MeTV New Jersey US</display-name>
+  </channel>
+  <channel id="mexicanal.us">
+    <display-name>Mexicanal US</display-name>
+  </channel>
+  <channel id="mgm.us">
+    <display-name>MGM US</display-name>
+  </channel>
+  <channel id="militaryhistory.us">
+    <display-name>Military History US</display-name>
+  </channel>
+  <channel id="mlbextrainnings720.us">
+    <display-name>MLB Extra Innings 720 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings721.us">
+    <display-name>MLB Extra Innings 721 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings722.us">
+    <display-name>MLB Extra Innings 722 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings723.us">
+    <display-name>MLB Extra Innings 723 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings724.us">
+    <display-name>MLB Extra Innings 724 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings725.us">
+    <display-name>MLB Extra Innings 725 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings726.us">
+    <display-name>MLB Extra Innings 726 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings727.us">
+    <display-name>MLB Extra Innings 727 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings728.us">
+    <display-name>MLB Extra Innings 728 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings729.us">
+    <display-name>MLB Extra Innings 729 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings730.us">
+    <display-name>MLB Extra Innings 731 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings731.us">
+    <display-name>MLB Extra Innings 731 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings732.us">
+    <display-name>MLB Extra Innings 732 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings733.us">
+    <display-name>MLB Extra Innings 733 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings734.us">
+    <display-name>MLB Extra Innings 734 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings735.us">
+    <display-name>MLB Extra Innings 735 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings736.us">
+    <display-name>MLB Extra Innings 736 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings737.us">
+    <display-name>MLB Extra Innings 737 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings738.us">
+    <display-name>MLB Extra Innings 738 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings739.us">
+    <display-name>MLB Extra Innings 739 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings740.us">
+    <display-name>MLB Extra Innings 740 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings741.us">
+    <display-name>MLB Extra Innings 741 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings742.us">
+    <display-name>MLB Extra Innings 742 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings743.us">
+    <display-name>MLB Extra Innings 743 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings744.us">
+    <display-name>MLB Extra Innings 744 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings745.us">
+    <display-name>MLB Extra Innings 745 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings746.us">
+    <display-name>MLB Extra Innings 746 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings747.us">
+    <display-name>MLB Extra Innings 747 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings748.us">
+    <display-name>MLB Extra Innings 748 US</display-name>
+  </channel>
+  <channel id="mlbextrainnings749.us">
+    <display-name>MLB Extra Innings 749 US</display-name>
+  </channel>
+  <channel id="mlbnetwork.us">
+    <display-name>MLB Network US</display-name>
+  </channel>
+  <channel id="moremax.us">
+    <display-name>More Max US</display-name>
+  </channel>
+  <channel id="motortrend.us">
+    <display-name>Motor Trend US</display-name>
+  </channel>
+  <channel id="moviemax.us">
+    <display-name>MOVIEMAX US</display-name>
+  </channel>
+  <channel id="movieplex.us">
+    <display-name>MoviePlex US</display-name>
+  </channel>
+  <channel id="msnbc.us">
+    <display-name>MSNBC US</display-name>
+  </channel>
+  <channel id="mtv.us">
+    <display-name>MTV US</display-name>
+  </channel>
+  <channel id="mtv2.us">
+    <display-name>MTV2 US</display-name>
+  </channel>
+  <channel id="mtvclassic.us">
+    <display-name>MTV Classic US</display-name>
+  </channel>
+  <channel id="mtvlive.us">
+    <display-name>MTV Live US</display-name>
+  </channel>
+  <channel id="my13kcop.us">
+    <display-name>MY13 Los Angeles US</display-name>
+  </channel>
+  <channel id="my20ktxh.us">
+    <display-name>MY20 Houston US</display-name>
+  </channel>
+  <channel id="my24wvtv.us">
+    <display-name>MY 24 Milwaukee US</display-name>
+  </channel>
+  <channel id="my38wsbk.us">
+    <display-name>My38 Boston US</display-name>
+  </channel>
+  <channel id="my65wrbw.us">
+    <display-name>MY65 Orlando US</display-name>
+  </channel>
+  <channel id="my9wwor.us">
+    <display-name>My9 New York US</display-name>
+  </channel>
+  <channel id="nasachannel.us">
+    <display-name>NASA Channel US</display-name>
+  </channel>
+  <channel id="natgeowild.us">
+    <display-name>National Geographic Wild US</display-name>
+  </channel>
+  <channel id="natgeo.us">
+    <display-name>National Geographic US</display-name>
+  </channel>
+  <channel id="natgeomundo.us">
+    <display-name>NatGeo Mundo US</display-name>
+  </channel>
+  <channel id="nbaleaguepass1.us">
+    <display-name>NBA League Pass 1 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass2.us">
+    <display-name>NBA League Pass 2 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass3.us">
+    <display-name>NBA League Pass 3 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass4.us">
+    <display-name>NBA League Pass 4 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass5.us">
+    <display-name>NBA League Pass 5 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass6.us">
+    <display-name>NBA League Pass 6 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass7.us">
+    <display-name>NBA League Pass 7 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass8.us">
+    <display-name>NBA League Pass 8 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass9.us">
+    <display-name>NBA League Pass 9 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass10.us">
+    <display-name>NBA League Pass 10 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass750.us">
+    <display-name>NBA League Pass 750 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass751.us">
+    <display-name>NBA League Pass 751 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass752.us">
+    <display-name>NBA League Pass 752 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass753.us">
+    <display-name>NBA League Pass 753 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass754.us">
+    <display-name>NBA League Pass 754 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass755.us">
+    <display-name>NBA League Pass 755 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass756.us">
+    <display-name>NBA League Pass 756 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass757.us">
+    <display-name>NBA League Pass 757 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass758.us">
+    <display-name>NBA League Pass 758 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass759.us">
+    <display-name>NBA League Pass 759 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass760.us">
+    <display-name>NBA League Pass 760 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass761.us">
+    <display-name>NBA League Pass 761 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass762.us">
+    <display-name>NBA League Pass 762 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass763.us">
+    <display-name>NBA League Pass 763 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass764.us">
+    <display-name>NBA League Pass 764 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass765.us">
+    <display-name>NBA League Pass 765 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass766.us">
+    <display-name>NBA League Pass 766 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass767.us">
+    <display-name>NBA League Pass 767 US</display-name>
+  </channel>
+  <channel id="nbaleaguepass768.us">
+    <display-name>NBA League Pass 768 US</display-name>
+  </channel>
+  <channel id="nbatv.us">
+    <display-name>NBA TV US</display-name>
+  </channel>
+  <channel id="nbc10wcau.us">
+    <display-name>NBC 10 Philadelphia US</display-name>
+  </channel>
+  <channel id="nbc15wmtv.us">
+    <display-name>NBC 15 Madison US</display-name>
+  </channel>
+  <channel id="nbc2ktuu.us">
+    <display-name>NBC 2 Alaska US</display-name>
+  </channel>
+  <channel id="nbc41kshb.us">
+    <display-name>NBC 41 Kansas City US</display-name>
+  </channel>
+  <channel id="nbc4knbc.us">
+    <display-name>NBC 4 LA US</display-name>
+  </channel>
+  <channel id="nbc4wcmh.us">
+    <display-name>NBC 4 Columbus US</display-name>
+  </channel>
+  <channel id="nbc5ksdk.us">
+    <display-name>NBC 5 St. Louis US</display-name>
+  </channel>
+  <channel id="nbc5wmaq.us">
+    <display-name>NBC 5 Chicago US</display-name>
+  </channel>
+  <channel id="nbc6wtvj.us">
+    <display-name>NBC 6 Miami US</display-name>
+  </channel>
+  <channel id="nbc9kusa.us">
+    <display-name>NBC 9 Denver US</display-name>
+  </channel>
+  <channel id="nbcwbts.us">
+    <display-name>NBC Boston US</display-name>
+  </channel>
+  <channel id="nbckare.us">
+    <display-name>NBC Kare 11 Minneapolis US</display-name>
+  </channel>
+  <channel id="nbckcra.us">
+    <display-name>NBC Sacramento US</display-name>
+  </channel>
+  <channel id="nbckhnl.us">
+    <display-name>CBS Honolulu US</display-name>
+  </channel>
+  <channel id="nbcking.us">
+    <display-name>NBC Seattle US</display-name>
+  </channel>
+  <channel id="nbckjrh.us">
+    <display-name>NBC Tulsa US</display-name>
+  </channel>
+  <channel id="nbckkco.us">
+    <display-name>NBC Grand Junction US</display-name>
+  </channel>
+  <channel id="nbcknsd.us">
+    <display-name>NBC San Diego US</display-name>
+  </channel>
+  <channel id="nbckprc.us">
+    <display-name>NBC Houston US</display-name>
+  </channel>
+  <channel id="nbcksnv.us">
+    <display-name>NBC Las Vegas US</display-name>
+  </channel>
+  <channel id="nbckxas.us">
+    <display-name>NBC Fort Worth US</display-name>
+  </channel>
+  <channel id="nbcsnwashington.us">
+    <display-name>NBCSN Washington US</display-name>
+  </channel>
+  <channel id="nbcsportsbayarea.us">
+    <display-name>NBC Sports Bay Area US</display-name>
+  </channel>
+  <channel id="nbcsportsboston.us">
+    <display-name>NBC Sports Boston US</display-name>
+  </channel>
+  <channel id="nbcsportscalifornia.us">
+    <display-name>NBC Sports California US</display-name>
+  </channel>
+  <channel id="nbcsportschicago.us">
+    <display-name>NBC Sports Chicago US</display-name>
+  </channel>
+  <channel id="nbcsportschicagoplus.us">
+    <display-name>NBC Sports Chicago Plus US</display-name>
+  </channel>
+  <channel id="nbcsportsnetwork.us">
+    <display-name>NBC Sports Network US</display-name>
+  </channel>
+  <channel id="nbcsportsnorthwest.us">
+    <display-name>NBC Sports Northwest US</display-name>
+  </channel>
+  <channel id="nbcsportsphiladelphia.us">
+    <display-name>NBC Sports Philadelphia US</display-name>
+  </channel>
+  <channel id="nbcsportsphiladelphiaplus.us">
+    <display-name>NBC Sports Philadelphia Plus US</display-name>
+  </channel>
+  <channel id="nbcuniverso.us">
+    <display-name>NBC Universo US</display-name>
+  </channel>
+  <channel id="nbcwave.us">
+    <display-name>Wave 3 Louisville US</display-name>
+  </channel>
+  <channel id="nbcwbal.us">
+    <display-name>NBC Baltimore US</display-name>
+  </channel>
+  <channel id="nbcwcnc.us">
+    <display-name>NBC Charlotte US</display-name>
+  </channel>
+  <channel id="nbcwcsh.us">
+    <display-name>NBC Portland US</display-name>
+  </channel>
+  <channel id="nbcwdiv.us">
+    <display-name>NBC Detroit US</display-name>
+  </channel>
+  <channel id="nbcwdsu.us">
+    <display-name>NBC New Orleans US</display-name>
+  </channel>
+  <channel id="nbcweau.us">
+    <display-name>ABC Eau Claire US</display-name>
+  </channel>
+  <channel id="nbcwesh.us">
+    <display-name>NBC Orlando US</display-name>
+  </channel>
+  <channel id="nbcwfla.us">
+    <display-name>NBC Tampa Bay US</display-name>
+  </channel>
+  <channel id="nbcwhiz.us">
+    <display-name>NBC Zanesville US</display-name>
+  </channel>
+  <channel id="nbcwjfw.us">
+    <display-name>NBC Wausau US</display-name>
+  </channel>
+  <channel id="nbcwkyc.us">
+    <display-name>NBC Cleveland US</display-name>
+  </channel>
+  <channel id="nbcwlio.us">
+    <display-name>NBC Lima US</display-name>
+  </channel>
+  <channel id="nbcwluc.us">
+    <display-name>NBC Marquette US</display-name>
+  </channel>
+  <channel id="nbcwnbc.us">
+    <display-name>NBC NY US</display-name>
+  </channel>
+  <channel id="nbcwoai.us">
+    <display-name>NBC San Antonio US</display-name>
+  </channel>
+  <channel id="nbcwptz.us">
+    <display-name>NBC Plattsburg US</display-name>
+  </channel>
+  <channel id="nbcwrc.us">
+    <display-name>NBC Washington DC US</display-name>
+  </channel>
+  <channel id="nbcwsaz.us">
+    <display-name>NBC Huntington US</display-name>
+  </channel>
+  <channel id="nbcwsmw.us">
+    <display-name>NBC Nashville US</display-name>
+  </channel>
+  <channel id="nbcwtmj.us">
+    <display-name>NBC Milwaukee US</display-name>
+  </channel>
+  <channel id="nbcwxia.us">
+    <display-name>NBC Atlanta US</display-name>
+  </channel>
+  <channel id="newenglandcablenews.us">
+    <display-name>NECN US</display-name>
+  </channel>
+  <channel id="newenglandsportsnetwork.us">
+    <display-name>New England Sports Network US</display-name>
+  </channel>
+  <channel id="newenglandsportsnetworkplus.us">
+    <display-name>NESN+ US</display-name>
+  </channel>
+  <channel id="newsmax.us">
+    <display-name>Newsmax US</display-name>
+  </channel>
+  <channel id="newsy.us">
+    <display-name>Newsy US</display-name>
+  </channel>
+  <channel id="nflfantasyzone.us">
+    <display-name>NFL Fantasy Zone US</display-name>
+  </channel>
+  <channel id="nflsundaymixchannel.us">
+    <display-name>NFL Sunday Ticket Mix 1 US</display-name>
+  </channel>
+  <channel id="nfl2sundaymixchannel.us">
+    <display-name>NFL Sunday Ticket Mix 2 US</display-name>
+  </channel>
+  <channel id="nflnetwork.us">
+    <display-name>NFL Network US</display-name>
+  </channel>
+  <channel id="nflredzone.us">
+    <display-name>NFL Red Zone US</display-name>
+  </channel>
+  <channel id="nflsundayticket705.us">
+    <display-name>NFL Sunday Ticket 705 US</display-name>
+  </channel>
+  <channel id="nflsundayticket706.us">
+    <display-name>NFL Sunday Ticket 706 US</display-name>
+  </channel>
+  <channel id="nflsundayticket707.us">
+    <display-name>NFL Sunday Ticket 707 US</display-name>
+  </channel>
+  <channel id="nflsundayticket708.us">
+    <display-name>NFL Sunday Ticket 708 US</display-name>
+  </channel>
+  <channel id="nflsundayticket709.us">
+    <display-name>NFL Sunday Ticket 709 US</display-name>
+  </channel>
+  <channel id="nflsundayticket710.us">
+    <display-name>NFL Sunday Ticket 710 US</display-name>
+  </channel>
+  <channel id="nflsundayticket711.us">
+    <display-name>NFL Sunday Ticket 711 US</display-name>
+  </channel>
+  <channel id="nflsundayticket712.us">
+    <display-name>NFL Sunday Ticket 712 US</display-name>
+  </channel>
+  <channel id="nflsundayticket713.us">
+    <display-name>NFL Sunday Ticket 713 US</display-name>
+  </channel>
+  <channel id="nflsundayticket714.us">
+    <display-name>NFL Sunday Ticket 714 US</display-name>
+  </channel>
+  <channel id="nflsundayticket715.us">
+    <display-name>NFL Sunday Ticket 715 US</display-name>
+  </channel>
+  <channel id="nflsundayticket716.us">
+    <display-name>NFL Sunday Ticket 716 US</display-name>
+  </channel>
+  <channel id="nflsundayticket717.us">
+    <display-name>NFL Sunday Ticket 717 US</display-name>
+  </channel>
+  <channel id="nflsundayticket718.us">
+    <display-name>NFL Sunday Ticket 718 US</display-name>
+  </channel>
+  <channel id="nflsundayticket719.us">
+    <display-name>NFL Sunday Ticket 719 US</display-name>
+  </channel>
+  <channel id="nhlcenterice1.us">
+    <display-name>NHL Center Ice 1 US</display-name>
+  </channel>
+  <channel id="nhlcenterice2.us">
+    <display-name>NHL Center Ice 2 US</display-name>
+  </channel>
+  <channel id="nhlcenterice3.us">
+    <display-name>NHL Center Ice 3 US</display-name>
+  </channel>
+  <channel id="nhlcenterice4.us">
+    <display-name>NHL Center Ice 4 US</display-name>
+  </channel>
+  <channel id="nhlcenterice5.us">
+    <display-name>NHL Center Ice 5 US</display-name>
+  </channel>
+  <channel id="nhlcenterice6.us">
+    <display-name>NHL Center Ice 6 US</display-name>
+  </channel>
+  <channel id="nhlcenterice7.us">
+    <display-name>NHL Center Ice 7 US</display-name>
+  </channel>
+  <channel id="nhlcenterice8.us">
+    <display-name>NHL Center Ice 8 US</display-name>
+  </channel>
+  <channel id="nhlcenterice9.us">
+    <display-name>NHL Center Ice 9 US</display-name>
+  </channel>
+  <channel id="nhlcenterice10.us">
+    <display-name>NHL Center Ice 10 US</display-name>
+  </channel>
+  <channel id="nhlcenterice11.us">
+    <display-name>NHL Center Ice 11 US</display-name>
+  </channel>
+  <channel id="nhlcenterice12.us">
+    <display-name>NHL Center Ice 12 US</display-name>
+  </channel>
+  <channel id="nhlcenterice13.us">
+    <display-name>NHL Center Ice 13 US</display-name>
+  </channel>
+  <channel id="nhlcenterice14.us">
+    <display-name>NHL Center Ice 14 US</display-name>
+  </channel>
+  <channel id="nhlcenterice769.us">
+    <display-name>NHL Center Ice 769 US</display-name>
+  </channel>
+  <channel id="nhlcenterice770.us">
+    <display-name>NHL Center Ice 770 US</display-name>
+  </channel>
+  <channel id="nhlcenterice771.us">
+    <display-name>NHL Center Ice 771 US</display-name>
+  </channel>
+  <channel id="nhlcenterice772.us">
+    <display-name>NHL Center Ice 772 US</display-name>
+  </channel>
+  <channel id="nhlcenterice773.us">
+    <display-name>NHL Center Ice 773 US</display-name>
+  </channel>
+  <channel id="nhlcenterice774.us">
+    <display-name>NHL Center Ice 774 US</display-name>
+  </channel>
+  <channel id="nhlcenterice775.us">
+    <display-name>NHL Center Ice 775 US</display-name>
+  </channel>
+  <channel id="nhlcenterice776.us">
+    <display-name>NHL Center Ice 776 US</display-name>
+  </channel>
+  <channel id="nhlcenterice777.us">
+    <display-name>NHL Center Ice 777 US</display-name>
+  </channel>
+  <channel id="nhlcenterice778.us">
+    <display-name>NHL Center Ice 778 US</display-name>
+  </channel>
+  <channel id="nhlcenterice779.us">
+    <display-name>NHL Center Ice 779 US</display-name>
+  </channel>
+  <channel id="nhlcenterice780.us">
+    <display-name>NHL Center Ice 780 US</display-name>
+  </channel>
+  <channel id="nhlcenterice781.us">
+    <display-name>NHL Center Ice 781 US</display-name>
+  </channel>
+  <channel id="nhlcenterice782.us">
+    <display-name>NHL Center Ice 782 US</display-name>
+  </channel>
+  <channel id="nhlcenterice783.us">
+    <display-name>NHL Center Ice 783 US</display-name>
+  </channel>
+  <channel id="nhlcenterice784.us">
+    <display-name>NHL Center Ice 784 US</display-name>
+  </channel>
+  <channel id="nhlcenterice785.us">
+    <display-name>NHL Center Ice 785 US</display-name>
+  </channel>
+  <channel id="nhlcenterice786.us">
+    <display-name>NHL Center Ice 786 US</display-name>
+  </channel>
+  <channel id="nhlcenterice787.us">
+    <display-name>NHL Center Ice 787 US</display-name>
+  </channel>
+  <channel id="nhlnetwork.us">
+    <display-name>NHL Network US</display-name>
+  </channel>
+  <channel id="nickelodeon.us">
+    <display-name>Nickelodeon US</display-name>
+  </channel>
+  <channel id="nickjr.us">
+    <display-name>Nick Jr. US</display-name>
+  </channel>
+  <channel id="nicktoons.us">
+    <display-name>Nicktoons US</display-name>
+  </channel>
+  <channel id="nickmusic.us">
+    <display-name>NickMusic US</display-name>
+  </channel>
+  <channel id="nyclifewnye.us">
+    <display-name>NYC Life US</display-name>
+  </channel>
+  <channel id="olympicchannel.us">
+    <display-name>Olympic Channel US</display-name>
+  </channel>
+  <channel id="oneamericanews.us">
+    <display-name>One America News US</display-name>
+  </channel>
+  <channel id="oprahwinfreynetwork.us">
+    <display-name>The Oprah Winfrey Network US</display-name>
+  </channel>
+  <channel id="outdoorchannel.us">
+    <display-name>Outdoor Channel US</display-name>
+  </channel>
+  <channel id="outermax.us">
+    <display-name>Outer Max US</display-name>
+  </channel>
+  <channel id="outsidetv.us">
+    <display-name>OutsideTV US</display-name>
+  </channel>
+  <channel id="ovation.us">
+    <display-name>Ovation US</display-name>
+  </channel>
+  <channel id="oxygen.us">
+    <display-name>Oxygen US</display-name>
+  </channel>
+  <channel id="pac12bayarea.us">
+    <display-name>PAC-12 Bay Area US</display-name>
+  </channel>
+  <channel id="pac12losangeles.us">
+    <display-name>PAC-12 Los Angeles US</display-name>
+  </channel>
+  <channel id="pac12mountain.us">
+    <display-name>PAC-12 Mountain US</display-name>
+  </channel>
+  <channel id="pac12network.us">
+    <display-name>Pac-12 Network US</display-name>
+  </channel>
+  <channel id="pac12oregon.us">
+    <display-name>PAC-12 Oregon US</display-name>
+  </channel>
+  <channel id="pac12washington.us">
+    <display-name>PAC-12 Washington US</display-name>
+  </channel>
+  <channel id="paramountnetwork.us">
+    <display-name>Paramount Network US</display-name>
+  </channel>
+  <channel id="pasiones.us">
+    <display-name>Pasiones US</display-name>
+  </channel>
+  <channel id="pbswgbh.us">
+    <display-name>PBS Boston US</display-name>
+  </channel>
+  <channel id="pbskbdi.us">
+    <display-name>PBS Denver US</display-name>
+  </channel>
+  <channel id="pbskcts.us">
+    <display-name>PBS Seattle US</display-name>
+  </channel>
+  <channel id="pbskids.us">
+    <display-name>PBS Kids US</display-name>
+  </channel>
+  <channel id="pbsklvx.us">
+    <display-name>PBS Las Vegas US</display-name>
+  </channel>
+  <channel id="pbsnjtv.us">
+    <display-name>PBS New Jersey US</display-name>
+  </channel>
+  <channel id="pbsthirteen.us">
+    <display-name>PBS Thirteen US</display-name>
+  </channel>
+  <channel id="pbsvermontvpbs.us">
+    <display-name>PBS Vermont US</display-name>
+  </channel>
+  <channel id="pbsvpbsdt2.us">
+    <display-name>PBS Vermont Plus US</display-name>
+  </channel>
+  <channel id="pbswetk.us">
+    <display-name>PBS Vermont US</display-name>
+  </channel>
+  <channel id="pbswgcu.us">
+    <display-name>PBS SW Florida US</display-name>
+  </channel>
+  <channel id="pbswlrn.us">
+    <display-name>PBS Miamo FL US</display-name>
+  </channel>
+  <channel id="pbswgtv.us">
+    <display-name>PBS Atlanta US</display-name>
+  </channel>
+  <channel id="pbswliw21.us">
+    <display-name>PBS 21 Garden City US</display-name>
+  </channel>
+  <channel id="pbswpbt.us">
+    <display-name>PBS South Florida US</display-name>
+  </channel>
+  <channel id="pbswpsu.us">
+    <display-name>PBS Pennsylvania US</display-name>
+  </channel>
+  <channel id="pbswttw.us">
+    <display-name>PBS Chicago US</display-name>
+  </channel>
+  <channel id="playboy.us">
+    <display-name>Playboy US</display-name>
+  </channel>
+  <channel id="playboy2.us">
+    <display-name>Playboy 2 US</display-name>
+  </channel>
+  <channel id="poptv.us">
+    <display-name>PopTV US</display-name>
+  </channel>
+  <channel id="premierleagueextra1.us">
+    <display-name>Premier League Extra Time 1 US</display-name>
+  </channel>
+  <channel id="premierleagueextra2.us">
+    <display-name>Premier League Extra Time 2 US</display-name>
+  </channel>
+  <channel id="premierleagueextra3.us">
+    <display-name>Premier League Extra Time 3 US</display-name>
+  </channel>
+  <channel id="premierleagueextra4.us">
+    <display-name>Premier League Extra Time 4 US</display-name>
+  </channel>
+  <channel id="premierleagueextra5.us">
+    <display-name>Premier League Extra Time 5 US</display-name>
+  </channel>
+  <channel id="pursuitchannel.us">
+    <display-name>Pursuit Channel US</display-name>
+  </channel>
+  <channel id="qvc.us">
+    <display-name>QVC US</display-name>
+  </channel>
+  <channel id="qvcplus.us">
+    <display-name>QVC Plus US</display-name>
+  </channel>
+  <channel id="reelzchannel.us">
+    <display-name>Reelz Channel US</display-name>
+  </channel>
+  <channel id="retroplex.us">
+    <display-name>RetroPlex US</display-name>
+  </channel>
+  <channel id="retrotv.us">
+    <display-name>Retro TV US</display-name>
+  </channel>
+  <channel id="revn.us">
+    <display-name>Revn US</display-name>
+  </channel>
+  <channel id="rfdtv.us">
+    <display-name>RFD TV US</display-name>
+  </channel>
+  <channel id="secnetwork.us">
+    <display-name>SEC Network US</display-name>
+  </channel>
+  <channel id="sevennewswsvn.us">
+    <display-name>Seven News Miami US</display-name>
+  </channel>
+  <channel id="showtime.us">
+    <display-name>Showtime US</display-name>
+  </channel>
+  <channel id="showtime2.us">
+    <display-name>Showtime 2 US</display-name>
+  </channel>
+  <channel id="showtimeshowcase.us">
+    <display-name>Showtime Showcase US</display-name>
+  </channel>
+  <channel id="showtimeextreme.us">
+    <display-name>Showtime Extreme US</display-name>
+  </channel>
+  <channel id="showtimebeyond.us">
+    <display-name>Showtime Beyond US</display-name>
+  </channel>
+  <channel id="showtimenext.us">
+    <display-name>Showtime Next US</display-name>
+  </channel>
+  <channel id="showtimewomen.us">
+    <display-name>Showtime Women US</display-name>
+  </channel>
+  <channel id="rshowtimefamilyzone.us">
+    <display-name>Showtime Family Zone US</display-name>
+  </channel>
+  <channel id="smithsonianchannel.us">
+    <display-name>Smithsonian Channel US</display-name>
+  </channel>
+  <channel id="sonlifenetwork.us">
+    <display-name>SonLife Network US</display-name>
+  </channel>
+  <channel id="sony.us">
+    <display-name>Sony US</display-name>
+  </channel>
+  <channel id="spectrumdeportes.us">
+    <display-name>Spectrum Deportes US</display-name>
+  </channel>
+  <channel id="spectrumsportsnet.us">
+    <display-name>Spectrum SportsNet US</display-name>
+  </channel>
+  <channel id="spectrumsportsnetla.us">
+    <display-name>Spectrum SportsNet LA US</display-name>
+  </channel>
+  <channel id="sportsmanchannel.us">
+    <display-name>Sportsman Channel US</display-name>
+  </channel>
+  <channel id="sportsnetnewyork.us">
+    <display-name>SportsNet New York US</display-name>
+  </channel>
+  <channel id="sportstimeohio.us">
+    <display-name>SportsTime Ohio US</display-name>
+  </channel>
+  <channel id="sprout.us">
+    <display-name>Sprout US</display-name>
+  </channel>
+  <channel id="starz.us">
+    <display-name>Starz US</display-name>
+  </channel>
+  <channel id="starzcinema.us">
+    <display-name>Starz Cinema US</display-name>
+  </channel>
+  <channel id="starzcomedy.us">
+    <display-name>Starz Comedy US</display-name>
+  </channel>
+  <channel id="starzedge.us">
+    <display-name>Starz Edge US</display-name>
+  </channel>
+  <channel id="starzencore.us">
+    <display-name>Starz Encore US</display-name>
+  </channel>
+  <channel id="starzencoreaction.us">
+    <display-name>Starz Encore Action US</display-name>
+  </channel>
+  <channel id="starzencoreblack.us">
+    <display-name>Starz Encore Black US</display-name>
+  </channel>
+  <channel id="starzencoreclassics.us">
+    <display-name>Starz Encore Classics US</display-name>
+  </channel>
+  <channel id="starzencorefamily.us">
+    <display-name>Starz Encore Family US</display-name>
+  </channel>
+  <channel id="starzencoresuspense.us">
+    <display-name>Starz Encore Suspense US</display-name>
+  </channel>
+  <channel id="starzencorewesterns.us">
+    <display-name>Starz Encore Westerns US</display-name>
+  </channel>
+  <channel id="starzinblack.us">
+    <display-name>Starz In Black US</display-name>
+  </channel>
+  <channel id="starzkidsfamily.us">
+    <display-name>Starz Kids &amp; Family US</display-name>
+  </channel>
+  <channel id="starzwest.us">
+    <display-name>Starz West US</display-name>
+  </channel>
+  <channel id="sundancetv.us">
+    <display-name>SundanceTV US</display-name>
+  </channel>
+  <channel id="syfy.us">
+    <display-name>Syfy US</display-name>
+  </channel>
+  <channel id="tbdtv.us">
+    <display-name>TBD TV US</display-name>
+  </channel>
+  <channel id="tbs.us">
+    <display-name>TBS US</display-name>
+  </channel>
+  <channel id="tcnksaodt7.us">
+    <display-name>The Country Network US</display-name>
+  </channel>
+  <channel id="teennick.us">
+    <display-name>TeenNick US</display-name>
+  </channel>
+  <channel id="telemundo.us">
+    <display-name>Telemundo US</display-name>
+  </channel>
+  <channel id="telemundo51wscv.us">
+    <display-name>Telemundo 51 US</display-name>
+  </channel>
+  <channel id="telemundokvda.us">
+    <display-name>Telemundo San Antonio US</display-name>
+  </channel>
+  <channel id="telemundokvea.us">
+    <display-name>Telemundo 52 L.A. US</display-name>
+  </channel>
+  <channel id="tennischannel.us">
+    <display-name>Tennis Channel US</display-name>
+  </channel>
+  <channel id="thecowboychannel.us">
+    <display-name>Cowboy Channel US</display-name>
+  </channel>
+  <channel id="thewordnetwork.us">
+    <display-name>The Word Network US</display-name>
+  </channel>
+  <channel id="thrillermax.us">
+    <display-name>ThrillerMAX US</display-name>
+  </channel>
+  <channel id="tlc.us">
+    <display-name>TLC US</display-name>
+  </channel>
+  <channel id="tmc.us">
+    <display-name>The Movie Channel US</display-name>
+  </channel>
+  <channel id="tmcxtra.us">
+    <display-name>The Movie Channel Xtra US</display-name>
+  </channel>
+  <channel id="tnt.us">
+    <display-name>TNT US</display-name>
+  </channel>
+  <channel id="travelchannel.us">
+    <display-name>Travel Channel US</display-name>
+  </channel>
+  <channel id="trinitybroadcastingnetwork.us">
+    <display-name>Trinity Broadcasting Network US</display-name>
+  </channel>
+  <channel id="trutv.us">
+    <display-name>truTV US</display-name>
+  </channel>
+  <channel id="turnerclassicmovies.us">
+    <display-name>Turner Classic Movies US</display-name>
+  </channel>
+  <channel id="tv5monde.us">
+    <display-name>TV5 Monde US</display-name>
+  </channel>
+  <channel id="tvg.us">
+    <display-name>TVG US</display-name>
+  </channel>
+  <channel id="tvg2.us">
+    <display-name>TVG 2 US</display-name>
+  </channel>
+  <channel id="tvlandeast.us">
+    <display-name>TV Land US</display-name>
+  </channel>
+  <channel id="tvlandwest.us">
+    <display-name>TV Land West US</display-name>
+  </channel>
+  <channel id="tvone.us">
+    <display-name>TV One US</display-name>
+  </channel>
+  <channel id="unimas.us">
+    <display-name>UniMas US</display-name>
+  </channel>
+  <channel id="universalkids.us">
+    <display-name>Universal Kids US</display-name>
+  </channel>
+  <channel id="univision.us">
+    <display-name>Univisión Network US</display-name>
+  </channel>
+  <channel id="univision23wltv.us">
+    <display-name>Univision 23 Miami US</display-name>
+  </channel>
+  <channel id="univisiondeportes.us">
+    <display-name>Univision Deportes US</display-name>
+  </channel>
+  <channel id="univisionkwex.us">
+    <display-name>Univision San Antonio US</display-name>
+  </channel>
+  <channel id="univisionwlii.us">
+    <display-name>Univision Puerto Rico US</display-name>
+  </channel>
+  <channel id="upliftingentertainment.us">
+    <display-name>Uplifting Entertainment US</display-name>
+  </channel>
+  <channel id="usanetwork.us">
+    <display-name>USA Network US</display-name>
+  </channel>
+  <channel id="usarmenia.us">
+    <display-name>US Armenia US</display-name>
+  </channel>
+  <channel id="valutv.us">
+    <display-name>Valu TV US</display-name>
+  </channel>
+  <channel id="vh1.us">
+    <display-name>VH1 US</display-name>
+  </channel>
+  <channel id="viceland.us">
+    <display-name>Viceland US</display-name>
+  </channel>
+  <channel id="vmetelevision.us">
+    <display-name>V-Me Television US</display-name>
+  </channel>
+  <channel id="wapa2deportes.us">
+    <display-name>WAPA 2 Deportes US</display-name>
+  </channel>
+  <channel id="wapaamerica.us">
+    <display-name>Wapa América US</display-name>
+  </channel>
+  <channel id="wapatv.us">
+    <display-name>WAPA US</display-name>
+  </channel>
+  <channel id="wciu.us">
+    <display-name>WCIU The U Chicago US</display-name>
+  </channel>
+  <channel id="weatherchannel.us">
+    <display-name>Weather Channel US</display-name>
+  </channel>
+  <channel id="weathernation.us">
+    <display-name>Weather Nation US</display-name>
+  </channel>
+  <channel id="wetv.us">
+    <display-name>We TV US</display-name>
+  </channel>
+  <channel id="wgn9chicago.us">
+    <display-name>WGN9 Chicago US</display-name>
+  </channel>
+  <channel id="wgnamerica.us">
+    <display-name>WGN America US</display-name>
+  </channel>
+  <channel id="willowcricket.us">
+    <display-name>Willow Cricket US</display-name>
+  </channel>
+  <channel id="womensentertainment.us">
+    <display-name>Women\&#x27;s Entertainment US</display-name>
+  </channel>
+  <channel id="wlnytv1055.us">
+    <display-name>WLNY TV10/55 US</display-name>
+  </channel>
+  <channel id="wmeuchicago.us">
+    <display-name>WMEU The U Too Chicago US</display-name>
+  </channel>
+  <channel id="wnlo.us">
+    <display-name>CW 23 US</display-name>
+  </channel>
+  <channel id="worldfishingnetwork.us">
+    <display-name>WFN US</display-name>
+  </channel>
+  <channel id="wpix.us">
+    <display-name>Pix 11 US</display-name>
+  </channel>
+  <channel id="wwe.us">
+    <display-name>WWE US</display-name>
+  </channel>
+  <channel id="yesnetwork.us">
+    <display-name>YES Network US</display-name>
+  </channel>
+</tv>
